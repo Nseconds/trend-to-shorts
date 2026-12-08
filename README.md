@@ -43,3 +43,6 @@ cd web && npm install && npm run dev
 
 ## Tested
 Ran offline (no keys, no network): sample trends → template script → 7 frames → 35.9 s 1080×1920 H.264 video with a silent track, in about 18 s on a laptop-class CPU.
+
+## License
+MIT. See [LICENSE](LICENSE).
